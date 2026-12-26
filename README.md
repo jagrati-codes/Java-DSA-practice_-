@@ -9,8 +9,13 @@ TOPICS COVERED:
 ~Two Pointers
 ~Sliding Window
 ~Recursion
+~BackTracking
 ~Linked Lists
+~Stacks
+~Queue
 ~Trees and Graphs
+
+~OOPs as well
 
 PURPOSE:
 *Strengthen problem solving skills
